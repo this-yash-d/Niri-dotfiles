@@ -5,10 +5,12 @@ This repo contains my configuration files for the Niri window manager, and inspi
 **Top bar:** waybar
 **Launcher:** fuzzel
 **Other utilities:**
+- cmus (music player)
 - swaync
 - swaybg
 - swaylock
 - wob (for volume and brightness osd)
+
 **Font:** Inter
 
 The wallpaper is an edited version of [this image from wallhaven](https://wallhaven.cc/w/ymd967).
