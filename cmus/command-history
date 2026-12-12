@@ -1,0 +1,40 @@
+q
+set softvol=false
+set softvol=true
+update-cache -f
+add Music/musica/
+bind -f common 2 view sorted
+clear
+clear 
+update-cache 
+add 00_main/
+add main/
+live-filter 
+add .
+add Avicii/
+add arms.m4a
+cd Music/
+add Music/Taylor Swift/
+refresh 
+add Somewhere Only We Know.m4a
+add Daylight.m4a
+add Hozier/
+add Just A Dream.m4a
+add SNAP.m4a
+add SNAP.m4a 
+add Sheeran/
+add OneRepublic/
+add Taylor Swift/
+add Selena Gomez/
+add Jake Cornell/
+add Miley/
+ls
+add Music/Lana Del Rey/
+add Music/Halsey/
+add Music/Benson Boone/
+add Music/Imagine Dragons/
+add Music/AJR/
+add Music/AURORA/
+add Music/
+colorscheme catppuccin
+add /mnt/Gray/music/

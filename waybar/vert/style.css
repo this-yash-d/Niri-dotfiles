@@ -1,0 +1,161 @@
+* {
+    font-family: "Inter Semibold";
+    font-size: 16px;
+    border: none;
+    border-radius: 0px 0px 0px 0px;
+    padding: 0px 0px;
+    margin-left: 1px;
+}
+
+/* ── base ── */
+window#waybar {
+    background-color: rgba(17, 16, 16, 1.0);
+    color: #e8e8ea;
+}
+
+/* ── Workspaces ── */
+#workspaces {
+    padding: 10px 10px 10px 0px;
+    margin: 0 10px;
+}
+
+#workspaces button {
+    padding: 7px 0px;
+    color: rgba(255, 255, 255, 0.35);
+    background: transparent;
+    border-radius: 0;
+    transition: color 0.15s ease;
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #e8e8ea;
+    border-radius: 0px;
+}
+
+#workspaces button.focused {
+    color: #ffffff;
+    background: transparent;
+}
+
+#workspaces button.urgent {
+    color: #ff6b6b;
+}
+
+/* ── Window title ── */
+#window {
+    color: rgba(255, 255, 255, 1.0);
+    letter-spacing: 0.01em;
+    padding-left: 12px;
+}
+
+window#waybar.empty #window {
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+    opacity: 0;
+}
+
+/* ── Clock ── */
+#clock {
+    color: #e8e8ea;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    letter-spacing: 0.1em;
+    margin-bottom: 5px;
+}
+
+/* ── Battery ── */
+#battery {
+    color: rgba(245, 245, 255, 1.0);
+    padding-right: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 5px;
+}
+#battery.warning {
+    color: #ff9f43;
+}
+#battery.critical {
+    color: #ff6b6b;
+}
+#battery.charging {
+    color: #81c784;
+}
+
+/* ── Pulseaudio ── */
+#pulseaudio {
+    color: rgba(232, 232, 234, 1.0);
+    padding: 10px 0px;
+    padding-right: 10px;
+    font-size: 15px;
+}
+#pulseaudio.muted {
+    color: rgba(240, 240, 255, 1.0);
+    font-size: 15px;
+}
+
+/* ── Tray ── */
+#tray {
+    font-size: 12px;
+    padding-right: 10px;
+    margin: 0 5px;
+}
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    color: #ff9f43;
+}
+
+/* ── Notification ── */
+#custom-notification {
+    color: rgba(232, 232, 234, 1.0);
+    padding: 10px 0px;
+    margin-left: 7px;
+    font-size: 13px;
+}
+
+/* ── cmus ── */
+#custom-cmus {
+    color: rgba(230, 230, 230, 1.0);
+}
+
+/* ── Tooltip ── */
+tooltip {
+    background-color: rgba(40, 40, 44, 1.0);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    color: #e8e8ea;
+    font-family: "Inter Semibold", sans-serif;
+}
+tooltip label {
+    color: #e8e8ea;
+    padding: 4px 2px;
+}
+
+#custom-icon {
+    font-size: 20px;
+    padding-top: 15px;
+    padding-left: 15px;
+    margin-left: 0px;
+}
+
+/* ── Niri workspaces ── */
+#niri-workspaces {
+    background-color: transparent;
+    border-radius: 0;
+    padding: 0px 0px;
+    margin: 0;
+    color: rgba(255, 255, 255, 1.0);
+}
+
+#taskbar {
+    margin: 10px 0px;
+}
+
+#taskbar button {
+    padding: 5px 0px;
+}
+
+

@@ -1,0 +1,165 @@
+* {
+    font-family: "Inter";
+    font-size: 18px;
+}
+
+/* ── base ── */
+window#waybar {
+    background-color: rgba(0, 0, 0, 0.0);
+    color: #e8e8ea;
+}
+
+/* ============= Left ============ */
+
+#custom-icon {
+    font-size: 18px;
+    padding-top: 0px;
+    margin-left:5px;
+}
+
+/* ── Workspaces ── */
+#workspaces {
+    padding-left: 20px;
+}
+
+#workspaces button {
+    padding: 0 0px;
+    color: rgba(255, 255, 255, 0.50);
+    background: transparent;
+    border-radius: 0;
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.3);
+    color: #e8e8ea;
+    border-radius: 0px;
+}
+
+#workspaces button.focused {
+    color: #ffffff;
+    background: transparent;
+}
+
+#workspaces button.urgent {
+    color: #ff6b6b;
+}
+
+/* ── taskbar ── */
+#taskbar {
+    margin: 0px 0px;
+}
+
+#taskbar button {
+    padding: 0px 10px 0px 10px;
+}
+
+
+/* ── Window title ── */
+#window {
+    color: rgba(255, 255, 255, 1.0);
+    letter-spacing: 0.01em;
+    padding-left: 12px;
+}
+
+window#waybar.empty #window {
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+    opacity: 0;
+}
+
+/* ============= Center ============ */
+
+/* ── cmus ── */
+#custom-cmus {
+    color: rgba(230, 230, 230, 1.0);
+}
+
+/* ============= Right ============ */
+
+#custom-control {
+    margin-left: 5px;
+    margin-right: 10px;
+}
+
+/* ── Pulseaudio ── */
+#pulseaudio {
+    color: rgba(232, 232, 234, 1.0);
+    font-size: 16px;
+    margin: 0 5px 0 10px;
+}
+#pulseaudio.muted {
+    color: rgba(240, 240, 255, 1.0);
+    font-size: 18px;
+}
+
+/* ── battery saver ── */
+#power-profiles-daemon {
+    color: rgba(245, 245, 255, 1.0);
+    margin: 0 15px 0 10px;
+    font-size: 15;
+}
+
+/* ── night light ── */
+#custom-wlsunset {
+    font-size: 14px;
+    margin: 0 20px 0 5px;
+}
+
+/* ── Tray ── */
+#tray {
+    font-size: 15px;
+    padding: 0;
+    margin: 0 5px;
+}
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    color: #ff9f43;
+}
+
+/* ── Notification ── */
+#custom-notification {
+    color: rgba(232, 232, 234, 1.0);
+    font-size: 15px;
+    margin: 0 5px 0 10px;
+}
+
+/* ── Battery ── */
+#battery {
+    color: rgba(245, 245, 255, 1.0);
+    margin: 0px 7px 0px 7px;
+}
+#battery.warning {
+    color: #ff9f43;
+}
+#battery.critical {
+    color: #ff6b6b;
+}
+#battery.charging {
+    color: #81c784;
+}
+
+/* ── Clock ── */
+#clock {
+    color: #e8e8ea;
+    padding-right: 20px;
+    letter-spacing: 0.09em;
+}
+
+/* ============= Tooltip ============ */
+
+tooltip {
+    background-color: rgba(40, 40, 44, 1.0);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    color: #e8e8ea;
+    font-family: "Inter, Bold", sans-serif;
+}
+tooltip label {
+    color: #e8e8ea;
+    padding: 4px 2px;
+}
+

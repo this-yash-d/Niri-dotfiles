@@ -1,0 +1,210 @@
+{
+    "layer": "top",
+    "height": 32,
+//    "width": 1910,
+    "position": "top",
+    "spacing": 10,
+
+// ------------- base ------------ // 
+    
+    "modules-left": [
+	    "niri/workspaces",
+        "custom/icon",
+	    "wlr/taskbar"
+    ],
+    
+    "modules-center": [
+        "custom/cmus"
+    ],
+
+    "modules-right": [
+        "pulseaudio", 
+        "group/system",
+        "battery", 
+        "clock"
+    ],
+
+// ------------- Left ------------ // 
+    "custom/icon": {
+        //"format": ""
+        //"format": "󰣘",
+        //"format": " 󰣙 ",
+        "format": "Believe",
+        //"format": "",
+        //"format": "",
+        //"format": "",
+        //"format": "",
+        //"format": "󱇪"
+        //"format": "󰄄"
+        "on-click": "pkill fuzzel || fuzzel"
+    },
+
+    "niri/workspaces": {
+        "format": "<span font='16px'>{icon}</span>",
+        "format-icons": {
+            "1":"󰔶",
+            "2":"󰝥",
+            "3":"󰞇",
+            "4":"󰝤"
+        },
+        "current-only": true
+    },
+
+    "wlr/taskbar": {
+        "format": "{name}",
+        "truncate": true,
+        "icon-size": 25,
+        "spacing": 10,
+        "on-click": "activate",
+	    "active-first":true,
+        "rewrite": {
+            "^(.{10}).+$": "$1…",
+            "GNU Image Manipulation Program": "GIMP",
+            "Chromium Web Browser": "Chromium",
+            "Libreoffice Calc": "Excel",
+            "Libreoffice Writer": "Word",
+            "Heroic Games Launcher": "Games",
+            "Eye of GNOME": "Photos"
+        },
+        "ignore-list": [
+            "Alacritty",
+            "com.obsproject.Studio"
+        ]
+    },
+
+    "niri/window": {
+    "min-length": 0,
+    "max-length": 15,
+	"format": "{}",
+	"rewrite": {
+            "": "Levi",
+            " ": "Levi",
+//		    "(.+) - (.+)": "Music",
+            "Alacritty": "Terminal",
+            "(.+) — Mozilla Firefox": "Firefox",
+            "(.+) — Ablaze Floorp": "Browser",
+            "(.+) - Chromium": "Chromium",
+            "(.+) - Helium": "Helium",
+		    "(.+) - Brave": "Brave",
+            "(.*)- YouTube(.*)": "YouTube"
+        }
+    },
+
+// ------------- Center  ------------ // 
+
+    "custom/cmus": {
+	    "format":"{}",
+	    "interval": 2,
+        "exec": "cmus-remote -C \"format_print '%t'\" 2>/dev/null || echo ''",
+	    "on-click": "alacritty -e cmus",
+	    "tooltip": false
+    },
+
+// ------------- Group ------------ // 
+    "group/system": {
+        "orientation": "horizontal",
+        "drawer": {
+            "transition-left-to-right":false,
+            "click-to-reveal": true},
+        "modules": [
+            "custom/control",
+            "power-profiles-daemon",
+            "custom/wlsunset",
+            "tray",
+            "custom/notification"
+        ]
+       },
+
+    "custom/control":{
+        "format": "󰘳",
+        "tooltip-format": "control group"
+    },
+
+
+// ------------- Right  ------------ // 
+
+
+    "pulseaudio": {
+        "format": "{icon}",
+        "format-bluetooth": "{icon}",
+        "format-bluetooth-muted": "󰝟 ",
+        "format-muted": "󰝟 ",
+        "format-icons": {
+            "headphone": "󰋋 ",
+            "hands-free": "󰋋 ",
+            "headset": "󰋋 ",
+            "phone": "",
+            "portable": "",
+            "default": ["󰕾 "]
+        },
+        "on-click": "pavucontrol"
+    },
+
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+        "tooltip": true,
+        "format-icons": {
+            "default": "d",
+            "performance": "󰃠 ",
+            "balanced": "󰖨 ",
+            "power-saver": "󰃜 "
+        }
+    },   
+
+    "custom/wlsunset":{
+        "format": "",
+        "on-click": "bash ~/.config/niri/scripts/sunset.sh"
+    },
+    
+    "tray": {
+        "spacing": 20
+    },
+
+    "custom/notification": {
+	    "tooltip": false,
+	    "format": "{icon}",
+	    "format-icons": {
+		    "notification": " 󱅫  ",
+		    "none": " 󰂚  ",	
+		    "dnd-notification": "    ",
+        	"dnd-none": " 󰂠  "
+	    },
+	    "return-type": "json",
+	    "exec-if": "which swaync-client",
+	    "exec": "swaync-client -swb",
+	    "on-click": "swaync-client -t -sw",
+	    "escape": true
+    },
+
+    "battery": {
+	"bat": "BAT0",
+	"interval": 3,
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{capacity}  {icon}",
+        "format-charging": "{capacity}  ",
+        "format-plugged": "{capacity}  ",
+        "format-alt": "{time} {icon}",
+        "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
+        //"format-icons": [" ", " ", " ", " ", " "]
+    },
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "calendar": {
+        "mode": "month",
+        "on-scroll": 1,
+        "format": {
+            "today": "<span color='#f38ba8'><b><u>{}</u></b></span>"
+            }
+        },
+        "actions": {
+            "on-scroll-up": "shift_up",
+            "on-scroll-down": "shift_down"
+        }
+    }   
+} 

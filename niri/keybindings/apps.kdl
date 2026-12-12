@@ -1,0 +1,7 @@
+binds {
+
+    Mod+X hotkey-overlay-title="Terminal" { spawn "alacritty"; }
+    Alt+E hotkey-overlay-title="Files" { spawn "nautilus"; }
+    Alt+B hotkey-overlay-title="Floorp" { spawn "floorp"; } 
+
+}

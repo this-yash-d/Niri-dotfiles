@@ -1,0 +1,156 @@
+{
+// ------------- BASICS ------------ // 
+
+    "layer": "top",
+    "width": 51,
+    "position": "left",
+    "spacing": 5,
+
+// ------------- MODULE ORDER ------------ // 
+    
+    "modules-left": [
+        "custom/icon",
+        "wlr/taskbar",
+    ],
+    
+    "modules-center": [
+        "niri/workspaces",
+    ],
+
+    "modules-right": [
+        "pulseaudio", 
+        "tray", 
+        "custom/notification",
+        "battery", 
+        "clock",
+    ],
+
+// ------------- MODULE CONFIGURATION  ------------ // 
+
+    "custom/icon": {
+        //"format": "",
+        //"format": "",
+        //"format": "󰯙",
+        //"format": "",
+        //"format": "󰣘",
+        "format": "󰣙",
+        //"format": "",
+        //"format": "",
+        //"format": "",
+        //"format": "",
+        //"format": "󱇪",
+
+//        "on-click":"exec alacritty -e cmus",
+    },
+
+    "niri/window": {
+    "min-length": 0,
+    "max-length": 15,
+	"format": "{}",
+	"rewrite": {
+            "": "Levi",
+            " ": "Levi",
+//		    "(.+) - (.+)": "Music",
+            "Alacritty": "Terminal",
+            "(.+) — Mozilla Firefox": "Firefox",
+            "(.+) — Ablaze Floorp": "Browser",
+            "(.+) - Chromium": "Chromium",
+            "(.+) - Helium": "Helium",
+		    "(.+) - Brave": "Brave",
+            "(.*)- YouTube(.*)": "YouTube",
+            "(.*)- Claude(.*)": "Claude",
+	        "ChatGPT - (.*)": "ChatGPT",
+	        "Reddit - (.*)": "Reddit"
+        }
+    },
+
+    "niri/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "1":"󰔶",
+            "2":"■",
+            "3":"󰞇",
+            "4":"󰝥"
+        },
+        "disable-click": false,
+        "all-outputs": false,
+    },
+
+    "custom/cmus": {
+	"format":"{}",
+	"interval": 2,
+    "exec": "cmus-remote -C \"format_print '󰝚'\" 2>/dev/null || echo ''",
+//    "exec": "cmus-remote -C \"format_print '%t'\" 2>/dev/null || echo ''",
+	"on-click": "alacritty -e cmus",
+	"tooltip": false,
+    },
+
+    
+    "battery": {
+	"bat": "BAT0",
+	"interval": 3,
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{capacity}\n{icon}",
+        "format-charging": "{capacity}\n󰁽",
+        "format-plugged": "{capacity}\n󰁽",
+        "format-alt": "{time}\n{icon}",
+        "format-icons": ["", "", "", "", ""]
+//        "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
+    },
+
+    "pulseaudio": {
+        "format": "{icon}",
+        "format-bluetooth": "{icon}",
+        "format-bluetooth-muted": "󰝟",
+        "format-muted": "󰝟",
+        "format-icons": {
+            "headphone": "󰋋",
+            "hands-free": "󰋋",
+            "headset": "󰋋",
+            "phone": "",
+            "portable": "",
+            "default": ["󰕾"]
+        },
+        "on-click": "pavucontrol"
+    },
+
+    "tray": {
+        "spacing": 20
+    },
+
+    "custom/notification": {
+	"tooltip": false,
+	"format": "{icon}",
+	"format-icons": {
+		"notification": " 󱅫 ",
+		"none": " 󰂚 ",	
+		"dnd-notification": "   ",
+        	"dnd-none": " 󰂠 "
+	},
+	"return-type": "json",
+	"exec-if": "which swaync-client",
+	"exec": "swaync-client -swb",
+	"on-click": "swaync-client -t -sw",
+	"escape": true
+    },
+    
+    "clock": {
+	"format": "{:%H\n%M}",
+    "on-click": "gsimplecal",
+	},
+
+    "wlr/taskbar": {
+        "format": "{icon}",
+        "icon-size": 30,
+        "spacing": 20,
+        "on-click": "activate",
+        "ignore-list": [
+            "Alacritty",
+            "Twintaillauncher",
+            "gsimplecal",
+        ],
+    }
+ } 

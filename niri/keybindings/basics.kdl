@@ -1,0 +1,80 @@
+binds {
+// --------------- Interface --------------- //
+    
+    Mod+Space hotkey-overlay-title="Launcher" {
+            spawn "sh" "-c" "pkill fuzzel || fuzzel";}
+
+    Mod+V hotkey-overlay-title="Clipboard" { 
+            spawn "sh" "-c" "~/.config/niri/scripts/clipboard.sh"; }
+
+    Mod+Shift+F23 hotkey-overlay-title="Launcher" {
+            spawn "sh" "-c" "pkill fuzzel || fuzzel --config /home/levi/.config/fuzzel/fuzzel.ini";}
+
+    Mod+O repeat=false { toggle-overview; }
+    //Mod+Shift+F23 repeat=false { toggle-overview; }
+    
+    Ctrl+Q repeat=false { close-window; }
+    
+    // Power menu
+    Alt+F4 { spawn "sh" "-c" "~/.config/niri/scripts/logout.sh"; }
+
+    Super+L hotkey-overlay-title="Lock" { spawn "swaylock"; }
+    Super+N { spawn "sh" "-c" "swaync-client -t -sw"; }
+    
+    Mod+Shift+E { quit; }
+
+    Mod+K { show-hotkey-overlay; }
+    
+// --------------- screenshots --------------- //
+
+    // Screenshot
+    Print { screenshot-screen; }
+    Shift+Print { screenshot; }
+    Alt+Print { screenshot-window; }
+
+
+// --------------- Fn keys --------------- //
+    
+    XF86AudioRaiseVolume allow-when-locked=true { spawn "sh" "-c" "~/.config/niri/scripts/volume.sh up"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn "sh" "-c" "~/.config/niri/scripts/volume.sh down"; }
+    XF86AudioMute        allow-when-locked=true { spawn "sh" "-c" "~/.config/niri/scripts/volume.sh mute"; }
+    
+    XF86AudioMicMute     allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
+
+    XF86AudioPlay        allow-when-locked=true { spawn-sh "playerctl play-pause"; }
+    XF86AudioStop        allow-when-locked=true { spawn-sh "playerctl stop"; }
+    XF86AudioPrev        allow-when-locked=true { spawn-sh "playerctl previous"; }
+    XF86AudioNext        allow-when-locked=true { spawn-sh "playerctl next"; }
+
+    XF86MonBrightnessUp   allow-when-locked=true { spawn "sh" "-c" "~/.config/niri/scripts/brightness.sh up"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn "sh" "-c" "~/.config/niri/scripts/brightness.sh down"; }
+
+
+// --------------- optional --------------- //
+
+    // Applications such as remote-desktop clients and software KVM switches may
+    // request that niri stops processing the keyboard shortcuts defined here
+    // so they may, for example, forward the key presses as-is to a remote machine.
+    // It's a good idea to bind an escape hatch to toggle the inhibitor,
+    // so a buggy application can't hold your session hostage.
+    //
+    // The allow-inhibiting=false property can be applied to other binds as well,
+    // which ensures niri always processes them, even when an inhibitor is active.
+    Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+
+    // Powers off the monitors. To turn them back on, do any input like
+    // moving the mouse or pressing any other key.
+    //Mod+Shift+P { power-off-monitors; }
+    
+    // waybar hide 
+    Mod+S {spawn "sh" "-c" "killall -SIGUSR1 waybar"; }  
+    Mod+Shift+S {spawn "sh" "-c" "killall -SIGUSR2 waybar"; }  
+    Mod+Shift+W {spawn "sh" "-c" "$HOME/nextbg.sh"; }  
+
+// ---------------- NOCTALIA ---------------------//
+
+//    Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
+//    Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
+//    Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
+
+}

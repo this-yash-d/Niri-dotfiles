@@ -1,0 +1,34 @@
+// "/-" comments out the following node.
+// https://niri-wm.github.io/niri/Configuration:-Introduction
+
+include "peripherals.kdl"
+include "windows.kdl"
+include "keybindings/navigation.kdl"
+include "keybindings/apps.kdl"
+include "keybindings/basics.kdl"
+include "keybindings/personal.kdl"
+
+
+// ----------------- STARTUP -------------- //
+
+spawn-at-startup "swaybg" "-i" "/home/levi/Pictures/minimal/kirito.jpg" "-m" "fill"
+spawn-at-startup "waybar"
+spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
+spawn-at-startup "wob"
+spawn-sh-at-startup "bash -c ~/.config/niri/scripts/osd.sh"
+// spawn-at-startup "alacritty" "-e" "bash" "-c" "glow Projects/ytt.md; exec bash"
+
+
+// ----------------- MISC -------------- //
+
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+hotkey-overlay {
+    // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
+    skip-at-startup
+    hide-not-bound
+}
+
+prefer-no-csd
+
+

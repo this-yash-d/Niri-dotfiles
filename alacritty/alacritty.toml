@@ -1,0 +1,21 @@
+general.import = [
+  "~/.config/alacritty/themes/meow.toml"
+]
+
+[window]
+opacity = 1.0
+
+[font]
+size = 16.0
+#normal.family = "B612 Mono"
+#bold.family = "B612 Mono"
+#italic.family = "B612 Mono"
+normal.family = "Iosevka Nerd Font Propo"
+bold.family = "Iosevka Nerd Font"
+italic.family = "Iosevka Nerd Font"
+#normal.family = "Adwaita Mono"
+#bold.family = "Adwaita Mono,Bold"
+#italic.family = "Adwaita Mono, Regular Italic"
+
+[terminal]
+osc52 = "CopyPaste"

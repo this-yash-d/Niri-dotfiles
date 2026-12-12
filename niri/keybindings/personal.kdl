@@ -1,0 +1,8 @@
+binds {
+    Mod+2 { spawn "bash" "-c" "~/Scripts/nextbg.sh"; }
+    Mod+1 { spawn "bash" "-c" "~/Scripts/prevbg.sh"; }
+    Mod+3 { spawn "alacritty" "-e" "bash" "-c" "cd ~/Projects/mit/cs1/psets/ && uv run jupyter notebook; exec bash"; }
+    Mod+4 { spawn "alacritty" "-e" "bash" "-c" "cd ~/Projects/mit/cs1/psets/; exec bash"; }
+    Mod+5 { spawn "alacritty" "-e" "bash" "-c" "cd Projects/plan && glow mit.md; exec bash"; }
+    Mod+6 { spawn "alacritty" "-e" "bash" "-c" "vim Projects/textdump.md; exec bash"; }
+}
