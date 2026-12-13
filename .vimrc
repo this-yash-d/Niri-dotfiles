@@ -17,3 +17,6 @@ set hlsearch
 set tabstop=4
 set shiftwidth=4
 set expandtab
+
+" compile and run current c file"
+map <F5> :w <CR> :!gcc % -o %< && ./%< <CR>

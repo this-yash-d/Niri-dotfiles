@@ -36,7 +36,8 @@
         //"format": "",
         //"format": "󱇪"
         //"format": "󰄄"
-        "on-click": "pkill fuzzel || fuzzel"
+        "on-click": "pkill fuzzel || fuzzel",
+        "tooltip": false
     },
 
     "niri/workspaces": {
@@ -142,10 +143,9 @@
 
     "power-profiles-daemon": {
         "format": "{icon}",
-        "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+        "tooltip-format": "{profile}",
         "tooltip": true,
         "format-icons": {
-            "default": "d",
             "performance": "󰃠 ",
             "balanced": "󰖨 ",
             "power-saver": "󰃜 "
@@ -199,7 +199,7 @@
         "mode": "month",
         "on-scroll": 1,
         "format": {
-            "today": "<span color='#f38ba8'><b><u>{}</u></b></span>"
+            "today": "<span color='#04a5e5'><b><u>{}</u></b></span>"
             }
         },
         "actions": {
