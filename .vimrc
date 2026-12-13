@@ -19,4 +19,9 @@ set shiftwidth=4
 set expandtab
 
 " compile and run current c file"
-map <F5> :w <CR> :!gcc % -o %< && ./%< <CR>
+exec "set <A-CR>=\<Esc>\<CR>"
+map <A-CR> :w <CR> :!gcc % -o %< && ./%< <CR>
+imap <A-CR> <Esc>
+
+set background=dark
+colorscheme gruvbox
