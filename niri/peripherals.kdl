@@ -43,7 +43,7 @@ output "eDP-1" {
     // off
 
     // The format is "<width>x<height>" or "<width>x<height>@<refresh rate>".
-    mode "1920x1080@60.002"
+    mode "1920x1080@60.049"
 
     scale 1
 

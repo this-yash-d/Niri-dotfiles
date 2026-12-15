@@ -1,4 +1,10 @@
 let g:netrw_dirhistmax  =10
-let g:netrw_dirhistcnt =2
+let g:netrw_dirhistcnt =8
+let g:netrw_dirhist_8='/home/levi/.vim/colors'
+let g:netrw_dirhist_7='/home/levi/Projects/words/Everything_Matters'
+let g:netrw_dirhist_6='/home/levi/Projects/words/new-dawn'
+let g:netrw_dirhist_5='/home/levi/Projects/code/i-see'
+let g:netrw_dirhist_4='/home/levi'
+let g:netrw_dirhist_3='/home/levi/Projects/code/i-see'
 let g:netrw_dirhist_2='/home/levi/.config/waybar'
 let g:netrw_dirhist_1='/home/levi/.config/wofi'

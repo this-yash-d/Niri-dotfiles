@@ -1,3 +1,5 @@
+"============= basic stuff ============"
+
 set nocompatible
 syntax on
 filetype on
@@ -18,10 +20,19 @@ set tabstop=4
 set shiftwidth=4
 set expandtab
 
-" compile and run current c file"
+"============= theme  ============"
+set background=dark
+colorscheme gruvbox
+
+"============= shortcut for C ============"
 exec "set <A-CR>=\<Esc>\<CR>"
 map <A-CR> :w <CR> :!gcc % -o %< && ./%< <CR>
 imap <A-CR> <Esc>
 
-set background=dark
-colorscheme gruvbox
+"============= shortcut for C ============"
+call plug#begin()
+
+" List your plugins here
+   " Plug 'preservim/nerdtree'
+
+call plug#end()

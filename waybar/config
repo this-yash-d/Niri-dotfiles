@@ -18,7 +18,6 @@
     ],
 
     "modules-right": [
-        "pulseaudio", 
         "group/system",
         "battery", 
         "clock"
@@ -41,7 +40,7 @@
     },
 
     "niri/workspaces": {
-        "format": "<span font='16px'>{icon}</span>",
+        "format": "<span font='18px'>{icon}</span>",
         "format-icons": {
             "1":"󰔶",
             "2":"󰝥",
@@ -109,6 +108,7 @@
             "click-to-reveal": true},
         "modules": [
             "custom/control",
+            "pulseaudio", 
             "power-profiles-daemon",
             "custom/wlsunset",
             "tray",

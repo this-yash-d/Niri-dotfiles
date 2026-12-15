@@ -49,7 +49,7 @@ layout {
     struts {
         left 0
         right 0
-        top -8
+        top -5
         bottom 0
     }
 }
@@ -105,6 +105,7 @@ layer-rule {
 window-rule {
    // You can get away with just app-id="wezterm" if you want.
     match app-id=r#"Alacritty"#
+    match app-id=r#"kitty"#
     match app-id=r#"pavucontrol"#
     match app-id=r#"org.mozilla.firefox"#
     match app-id=r#"org.gnome.Nautilus"#
