@@ -15,6 +15,7 @@ This repo contains my configuration files for the Niri window manager, and inspi
 
 **Font:** Inter
 
-The wallpaper is an edited version of [this image from wallhaven](https://wallhaven.cc/w/ymd967).
+`kirito.jpg` is an edited version of [this image from wallhaven](https://wallhaven.cc/w/ymd967).
 
+The current wallpaper is [this](https://wallhaven.cc/w/nmvx21).
 

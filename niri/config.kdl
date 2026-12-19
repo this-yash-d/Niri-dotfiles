@@ -11,7 +11,7 @@ include "keybindings/personal.kdl"
 
 // ----------------- STARTUP -------------- //
 
-spawn-at-startup "swaybg" "-i" "/home/levi/Pictures/minimal/kirito.jpg" "-m" "fill"
+spawn-at-startup "swaybg" "-i" "/home/levi/Pictures/minimal/moon.jpg" "-m" "fill"
 spawn-at-startup "waybar"
 spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
 spawn-at-startup "wob"
