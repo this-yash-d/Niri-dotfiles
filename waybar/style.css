@@ -79,7 +79,7 @@ window#waybar.empty #window {
 
 #custom-control {
     margin-left: 5px;
-    margin-right: 10px;
+    margin-right: 25px;
 }
 
 /* ── Pulseaudio ── */
@@ -103,12 +103,11 @@ window#waybar.empty #window {
 /* ── night light ── */
 #custom-wlsunset {
     font-size: 14px;
-    margin: 0 20px 0 5px;
+    margin: 0 5px 0 5px;
 }
 
 /* ── Tray ── */
 #tray {
-    font-size: 15px;
     padding: 0;
     margin: 0 5px;
 }
@@ -145,7 +144,7 @@ window#waybar.empty #window {
 /* ── Clock ── */
 #clock {
     color: #e8e8ea;
-    padding-right: 20px;
+    padding-right: 0px;
     letter-spacing: 0.09em;
 }
 

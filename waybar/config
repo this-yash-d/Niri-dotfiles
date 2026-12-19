@@ -18,9 +18,11 @@
     ],
 
     "modules-right": [
-        "group/system",
+        "pulseaudio", 
+        "tray",
         "battery", 
-        "clock"
+        "clock",
+        "group/system"
     ],
 
 // ------------- Left ------------ // 
@@ -40,12 +42,12 @@
     },
 
     "niri/workspaces": {
-        "format": "<span font='18px'>{icon}</span>",
+        "format": "<span font='19px'>{icon}</span>",
         "format-icons": {
-            "1":"󰔶",
-            "2":"󰝥",
-            "3":"󰞇",
-            "4":"󰝤"
+            "1":" ",
+            "2":" ",
+            "3":"󰂫 ",
+            "4":" "
         },
         "current-only": true
     },
@@ -68,6 +70,7 @@
         },
         "ignore-list": [
             "Alacritty",
+            "kitty",
             "com.obsproject.Studio"
         ]
     },
@@ -108,17 +111,15 @@
             "click-to-reveal": true},
         "modules": [
             "custom/control",
-            "pulseaudio", 
             "power-profiles-daemon",
             "custom/wlsunset",
-            "tray",
             "custom/notification"
         ]
        },
 
     "custom/control":{
         "format": "󰘳",
-        "tooltip-format": "control group"
+        "tooltip-format": "Control Center"
     },
 
 
