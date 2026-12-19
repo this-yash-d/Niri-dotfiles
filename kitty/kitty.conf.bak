@@ -8,10 +8,15 @@ bold_italic_font auto
 font_size 16.0
 # END_KITTY_FONTS
 
-# keyboard
-map ctrl+plus change_font_size all +1.0
-map ctrl+minus change_font_size all -1.0
 
+# sounds
+enable_audio_bell no   
+
+# closing terminal
+confirm_os_window_close 0
+
+# ligatures; want >= without mixing the two
+disable_ligatures always
 
 #: Fonts {{{
 
@@ -3310,3 +3315,9 @@ map ctrl+minus change_font_size all -1.0
 #: }}}
 
 #: }}}
+
+
+# BEGIN_KITTY_THEME
+# Adwaita dark
+include current-theme.conf
+# END_KITTY_THEME
