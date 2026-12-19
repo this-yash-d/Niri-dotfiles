@@ -23,3 +23,7 @@ if [ -d ~/.bashrc.d ]; then
     done
 fi
 unset rc
+
+
+alias isee='cd ~/Projects/code/i-see'
+alias mit='cd ~/Projects/mit/'
