@@ -2,10 +2,10 @@ binds {
     //Mod+2 { spawn "bash" "-c" "~/Scripts/nextbg.sh"; }
 
     // Mod 0 for 3things
-    Mod+0 { spawn "kitty" "-e" "bash" "-c" "cd ~/Projects/words/Everything_Matters/ && glow 3things.md; exec bash"; }
+    Mod+0 { spawn "kitty" "-e" "bash" "-c" "cd ~/Projects/words/ && glow 3things.md; exec bash"; }
 
     // Mod 1 for writing directory
-    Mod+1 { spawn "kitty" "-e" "bash" "-c" "cd ~/Projects/words/new-dawn/ && tree -L 2; exec bash"; }
+    Mod+1 { spawn "kitty" "-e" "bash" "-c" "cd ~/Projects/words/new-dawn/ && tree -L 1; exec bash"; }
 
     // Mod 2 for study plan overview
     Mod+2 { spawn "kitty" "-e" "bash" "-c" "cd Projects/plan && glow mit.md; exec bash"; }
